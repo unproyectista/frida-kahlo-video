@@ -1,0 +1,116 @@
+{
+  "title": "Frida Kahlo: Vida y Obra",
+  "subtitle": "1907 — 1954",
+  "voice": "es-MX-DaliaNeural",
+  "voice_rate": "+3%",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "crossfade_sec": 0.6,
+  "closing_quote": "«Pies, ¿para qué los quiero\nsi tengo alas pa' volar?»",
+  "closing_author": "— Frida Kahlo (1907–1954)",
+  "scenes": [
+    {
+      "id": "01",
+      "image": "assets/scenes/01_casa_azul.jpg",
+      "tag": "01 · 1907",
+      "heading": "La Casa Azul",
+      "narration": "En 1907, en la Casa Azul de Coyoacán, nació Magdalena Carmen Frida Kahlo: una artista destinada a transformar el dolor en arte inmortal.",
+      "motion": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x_start": 0.0,
+        "pan_x_end": 0.0,
+        "pan_y_start": 0.02,
+        "pan_y_end": -0.02
+      },
+      "lead_in": 1.15,
+      "lead_out": 0.50
+    },
+    {
+      "id": "02",
+      "image": "assets/scenes/02_espejo_cama.jpg",
+      "tag": "02 · 1925",
+      "heading": "El accidente y el espejo",
+      "narration": "A los dieciocho años, un grave accidente de autobús la dejó postrada. Con un espejo sobre su cama, comenzó a pintarse a sí misma: su propia realidad.",
+      "motion": {
+        "zoom_start": 1.10,
+        "zoom_end": 1.01,
+        "pan_x_start": 0.015,
+        "pan_x_end": -0.01,
+        "pan_y_start": -0.025,
+        "pan_y_end": 0.02
+      },
+      "lead_in": 0.45,
+      "lead_out": 0.50
+    },
+    {
+      "id": "03",
+      "image": "assets/scenes/03_mexico_arte.jpg",
+      "tag": "03 · MÉXICO",
+      "heading": "Pasión y raíces populares",
+      "narration": "Su matrimonio con el muralista Diego Rivera marcó su vida de pasión y tormenta, mientras abrazaba con orgullo las raíces indígenas y el folclore mexicano.",
+      "motion": {
+        "zoom_start": 1.01,
+        "zoom_end": 1.12,
+        "pan_x_start": -0.02,
+        "pan_x_end": 0.02,
+        "pan_y_start": 0.015,
+        "pan_y_end": -0.015
+      },
+      "lead_in": 0.45,
+      "lead_out": 0.50
+    },
+    {
+      "id": "04",
+      "image": "assets/scenes/04_obra_simbolica.jpg",
+      "tag": "04 · SU OBRA",
+      "heading": "El universo simbólico",
+      "narration": "Sus autorretratos mezclaron simbolismo, naturaleza y emoción cruda. Obras como Las Dos Fridas y La Columna Rota convirtieron la vulnerabilidad en fuerza.",
+      "motion": {
+        "zoom_start": 1.12,
+        "zoom_end": 1.02,
+        "pan_x_start": 0.0,
+        "pan_x_end": 0.0,
+        "pan_y_start": -0.02,
+        "pan_y_end": 0.02
+      },
+      "lead_in": 0.45,
+      "lead_out": 0.50
+    },
+    {
+      "id": "05",
+      "image": "assets/scenes/05_retrato_icono.jpg",
+      "tag": "05 · IDENTIDAD",
+      "heading": "Ícono de autenticidad",
+      "narration": "Con sus trenzas, flores y trajes tehuanos, Frida desafió los cánones de belleza y género, volviéndose símbolo de autenticidad, rebeldía y libertad.",
+      "motion": {
+        "zoom_start": 1.01,
+        "zoom_end": 1.11,
+        "pan_x_start": 0.01,
+        "pan_x_end": -0.01,
+        "pan_y_start": 0.015,
+        "pan_y_end": -0.02
+      },
+      "lead_in": 0.45,
+      "lead_out": 0.50
+    },
+    {
+      "id": "06",
+      "image": "assets/scenes/06_viva_la_vida.jpg",
+      "tag": "06 · 1954",
+      "heading": "¡Viva la Vida!",
+      "narration": "Antes de morir en 1954, pintó sandías vibrantes con un mensaje eterno: Viva la Vida. Hoy, Frida Kahlo sigue inspirando al mundo entero.",
+      "motion": {
+        "zoom_start": 1.08,
+        "zoom_end": 1.0,
+        "pan_x_start": -0.015,
+        "pan_x_end": 0.01,
+        "pan_y_start": 0.01,
+        "pan_y_end": -0.015
+      },
+      "lead_in": 0.45,
+      "lead_out": 2.95
+    }
+  ]
+}
